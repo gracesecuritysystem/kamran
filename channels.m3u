@@ -1,0 +1,58 @@
+#EXTM3U
+
+#EXTINF:-1,Sports Channel 1
+http://example.com/sports1
+
+#EXTINF:-1,Sports Channel 2
+http://example.com/sports2
+
+#EXTINF:-1,Movies HD 1
+http://example.com/movies_hd_1
+
+#EXTINF:-1,Movies HD 2
+http://example.com/movies_hd_2
+
+#EXTINF:-1,News Channel
+http://example.com/news
+
+#EXTINF:-1,Entertainment 1
+http://example.com/entertainment1
+
+#EXTINF:-1,Entertainment 2
+http://example.com/entertainment2
+
+#EXTINF:-1,Music Channel
+http://example.com/music
+
+#EXTINF:-1,Documentary Channel
+http://example.com/documentary
+
+#EXTINF:-1,Kids Channel
+http://example.com/kids
+
+#EXTINF:-1,Live Events
+http://example.com/live_events
+
+#EXTINF:-1,International Sports
+http://example.com/int_sports
+
+#EXTINF:-1,Comedy Channel
+http://example.com/comedy
+
+#EXTINF:-1,Drama Series
+http://example.com/drama
+
+#EXTINF:-1,Reality TV
+http://example.com/reality
+
+#EXTINF:-1,Science Channel
+http://example.com/science
+
+#EXTINF:-1,Lifestyle Channel
+http://example.com/lifestyle
+
+#EXTINF:-1,Food & Cooking
+http://example.com/food
+
+#EXTINF:-1,Travel Channel
+http://example.com/travel
